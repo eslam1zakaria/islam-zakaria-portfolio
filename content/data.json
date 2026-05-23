@@ -1,0 +1,182 @@
+{
+  "settings": {
+    "siteName": "SnapFolio",
+    "pageTitle": "Islam Zakaria Khalil | Document Controller Portfolio",
+    "language": "ar",
+    "theme": "dark-red",
+    "accentColor": "#ff334e"
+  },
+  "profile": {
+    "nameArabic": "إسلام زكريا خليل",
+    "nameEnglish": "Islam Zakaria Khalil",
+    "title": "Construction Document Controller",
+    "subtitle": "Site & Head Office",
+    "shortLine": "منسق مستندات بيحوّل الورق والملفات لنظام واضح وسريع الوصول.",
+    "location": "Alexandria, Egypt",
+    "email": "islamzakareyakhalel@gmail.com",
+    "phone": "+20 155 570 5394",
+    "whatsapp": "201555705394",
+    "linkedin": "https://www.linkedin.com/in/islamzakariakhalil/",
+    "photo": "/assets/uploads/profile-islam-original.jpeg",
+    "cvFile": "/assets/files/Islam_Zakaria_Khalil_CV.pdf",
+    "aboutTitle": "عن إسلام",
+    "aboutText": "أنا إسلام زكريا خليل، منسق مستندات في مجال الإنشاءات، شغلي الأساسي إني أخلي حركة المستندات أوضح، أسرع، وأسهل في المتابعة. اشتغلت بين الموقع والمكتب الرئيسي، وده خلاني فاهم احتياجات التنفيذ، المكتب الفني، والمراجعات الإدارية. بحب النظام، وبحب أبني شيتات Excel تساعد الفريق يعرف كل مستند فين، مين استلمه، وإيه آخر حالة ليه. بالنسبة لي Document Control مش مجرد تسجيل ملفات؛ هو طريقة شغل تحفظ حق المشروع وتوفر وقت الفريق.",
+    "whatsappMessage": "السلام عليكم يا إسلام، وصلت لموقعك الشخصي SnapFolio وعايز أتواصل معاك بخصوص شغل Document Control."
+  },
+  "stats": [
+    { "number": "+5", "label": "سنوات خبرة", "note": "Document Control" },
+    { "number": "+10", "label": "أنواع مستندات", "note": "Logs & Registers" },
+    { "number": "Excel", "label": "Trackers & Dashboards", "note": "شيتات متابعة" },
+    { "number": "Site + HO", "label": "خبرة موقع ومكتب رئيسي", "note": "Coordination" }
+  ],
+  "experiences": [
+    {
+      "company": "El Maadi Group",
+      "role": "Document Controller",
+      "period": "Jul 2025 - Present",
+      "location": "Cairo & Alexandria, Egypt",
+      "details": "متابعة Purchase Requests، Payment Certificates، Cash Flow Plans، وتنسيق المستندات بين الإدارات والمكتب الفني والموقع. تجهيز Registers وTrackers وHyperlinks لتسهيل الوصول للمستندات."
+    },
+    {
+      "company": "Concrete for Housing and Development",
+      "role": "Document Controller",
+      "period": "Dec 2024 - Jun 2025",
+      "location": "Ras El Hekma, Marsa Matrouh",
+      "details": "إدارة دورة المستندات بالكامل في بيئة إنشاءات سريعة، مع تنظيم السجلات والملفات ومتابعة الحركة اليومية بين الموقع والمكتب الفني."
+    },
+    {
+      "company": "Elsewedy Cables",
+      "role": "Document Control Assistant / Document Controller",
+      "period": "Mar 2021 - Aug 2023",
+      "location": "New Administrative Capital, Cairo",
+      "details": "التدريب والعمل على إجراءات Document Control، استلام وتسجيل وأرشفة المستندات، متابعة Incoming / Outgoing، وتحديث Logs وRegisters."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Excel Document Register System",
+      "category": "Excel Sheets",
+      "summary": "نظام متابعة للمستندات، الحالات، المراجعات، والروابط المباشرة للملفات.",
+      "image": "/assets/uploads/excel-icon.svg",
+      "file": "",
+      "buttonText": "عرض التفاصيل"
+    },
+    {
+      "title": "Digital Archive System",
+      "category": "Document Control",
+      "summary": "تنظيم Hard Copy وSoft Copy وربط الملفات بروابط مباشرة لتقليل وقت البحث.",
+      "image": "/assets/uploads/archive-icon.svg",
+      "file": "",
+      "buttonText": "عرض التفاصيل"
+    },
+    {
+      "title": "Payment & Quantity Follow-up",
+      "category": "Technical Office",
+      "summary": "متابعة مستخلصات، كميات، Cash Flow، وملفات المكتب الفني المرتبطة بالمشروعات.",
+      "image": "/assets/uploads/projects-icon.svg",
+      "file": "",
+      "buttonText": "عرض التفاصيل"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Microsoft Excel",
+      "level": "Advanced",
+      "details": "Dashboards, formulas, trackers, summaries, hyperlinks, Pivot Tables, SUMIFS, COUNTIFS, VLOOKUP, IF.",
+      "icon": "/assets/uploads/excel-icon.svg"
+    },
+    {
+      "name": "Document Control Lifecycle",
+      "level": "Advanced",
+      "details": "Receiving, registering, routing, tracking, archiving, retrieval, revision control, controlled distribution.",
+      "icon": "/assets/uploads/doc-control-icon.svg"
+    },
+    {
+      "name": "Digital Archive System",
+      "level": "Advanced",
+      "details": "Hardcopy and softcopy filing systems with naming, traceability and fast retrieval.",
+      "icon": "/assets/uploads/archive-icon.svg"
+    },
+    {
+      "name": "SharePoint & OneDrive",
+      "level": "Good",
+      "details": "Document storage, sharing, controlled access and follow-up workflows.",
+      "icon": "/assets/uploads/sharepoint-icon.svg"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Microsoft Excel",
+      "usage": "Dashboards, Registers, Logs, Follow-up Sheets",
+      "details": "الأداة الأساسية لتنظيم وتحليل ومتابعة المستندات والكميات والحالات.",
+      "image": "/assets/uploads/excel-icon.svg"
+    },
+    {
+      "name": "Microsoft Word & Outlook",
+      "usage": "Letters, Transmittals, Emails",
+      "details": "تجهيز المراسلات، الخطابات، المتابعة اليومية، والتنسيق بين الفرق.",
+      "image": "/assets/uploads/word-icon.svg"
+    },
+    {
+      "name": "SharePoint / OneDrive",
+      "usage": "Digital Archive",
+      "details": "حفظ ومشاركة الملفات ومتابعة الوصول للنسخ الحديثة من المستندات.",
+      "image": "/assets/uploads/sharepoint-icon.svg"
+    },
+    {
+      "name": "ERP Systems",
+      "usage": "Requests & Process Follow-up",
+      "details": "متابعة الإجراءات الداخلية وبيانات الطلبات حسب نظام الشركة.",
+      "image": "/assets/uploads/erp-icon.svg"
+    },
+    {
+      "name": "Adobe Acrobat",
+      "usage": "PDF Handling",
+      "details": "مراجعة، ترتيب، ودمج ملفات PDF الخاصة بالمستندات والشهادات والمرفقات.",
+      "image": "/assets/uploads/acrobat-icon.svg"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Purchase Requests",
+      "description": "طلبات شراء ومتابعة مسار الاعتماد والتوقيع.",
+      "thumbnail": "/assets/uploads/doc-control-icon.svg",
+      "pdf": ""
+    },
+    {
+      "title": "Payment Certificates / Extracts",
+      "description": "مستخلصات ومرفقات مالية مرتبطة بالكميات والمتابعة.",
+      "thumbnail": "/assets/uploads/acrobat-icon.svg",
+      "pdf": ""
+    },
+    {
+      "title": "Drawings and Revisions",
+      "description": "رسومات ومراجعاتها ومتابعة آخر إصدار معتمد.",
+      "thumbnail": "/assets/uploads/archive-icon.svg",
+      "pdf": ""
+    },
+    {
+      "title": "Registers, Logs, and Trackers",
+      "description": "سجلات متابعة تساعد على معرفة حالة كل مستند بسرعة.",
+      "thumbnail": "/assets/uploads/excel-icon.svg",
+      "pdf": ""
+    }
+  ],
+  "gallery": [
+    { "title": "Professional Profile", "type": "Personal", "image": "/assets/uploads/profile-islam-original.jpeg", "description": "صورة شخصية داخل بيئة عمل منظمة." },
+    { "title": "Portfolio Image 1", "type": "Work", "image": "/assets/uploads/gallery-1.jpg", "description": "صورة من ملفات المعرض الشخصي والمهني." },
+    { "title": "Portfolio Image 2", "type": "Work", "image": "/assets/uploads/gallery-2.jpg", "description": "صورة من ملفات المعرض الشخصي والمهني." },
+    { "title": "Portfolio Image 3", "type": "Work", "image": "/assets/uploads/gallery-3.jpg", "description": "صورة من ملفات المعرض الشخصي والمهني." }
+  ],
+  "certificates": [
+    { "title": "ICDL", "issuer": "Training Certificate", "date": "", "image": "/assets/uploads/gallery-1.jpg", "file": "" },
+    { "title": "Microsoft Office Specialist", "issuer": "Word / Excel", "date": "", "image": "/assets/uploads/gallery-2.jpg", "file": "" },
+    { "title": "Advanced Excel", "issuer": "Excel Training", "date": "", "image": "/assets/uploads/gallery-3.jpg", "file": "" },
+    { "title": "ERP Course", "issuer": "LinkedIn Learning", "date": "", "image": "/assets/uploads/gallery-4.jpg", "file": "" }
+  ],
+  "courses": [
+    { "title": "Google Digital Marketing Fundamentals", "provider": "Google", "details": "أساسيات التسويق الرقمي وتحسين الظهور والتواصل." },
+    { "title": "Web Applications", "provider": "IEEE / EG-Tanta Academy", "details": "مبادئ تطبيقات الويب وفهم بيئة المواقع." },
+    { "title": "Professional Financial Accounting", "provider": "Training Course", "details": "أساسيات محاسبة مالية تساعد في فهم المستخلصات والملفات المالية." }
+  ]
+}

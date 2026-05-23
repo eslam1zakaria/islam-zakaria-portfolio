@@ -1,0 +1,138 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+locale: "ar"
+
+collections:
+  - label: "قاعدة بيانات الموقع"
+    name: "site_database"
+    files:
+      - label: "محتوى SnapFolio بالكامل"
+        name: "content"
+        file: "content/data.json"
+        format: "json"
+        fields:
+          - label: "إعدادات الموقع"
+            name: "settings"
+            widget: "object"
+            fields:
+              - { label: "اسم الموقع", name: "siteName", widget: "string" }
+              - { label: "عنوان الصفحة في المتصفح", name: "pageTitle", widget: "string" }
+              - { label: "لغة الموقع", name: "language", widget: "string", default: "ar" }
+              - { label: "نمط الألوان", name: "theme", widget: "string", default: "dark-red" }
+              - { label: "لون الموقع الأساسي", name: "accentColor", widget: "string", default: "#ff334e" }
+
+          - label: "البيانات الشخصية والواجهة"
+            name: "profile"
+            widget: "object"
+            fields:
+              - { label: "الاسم بالعربي", name: "nameArabic", widget: "string" }
+              - { label: "الاسم بالإنجليزي", name: "nameEnglish", widget: "string" }
+              - { label: "المسمى الوظيفي", name: "title", widget: "string" }
+              - { label: "وصف فرعي", name: "subtitle", widget: "string", required: false }
+              - { label: "جملة الواجهة", name: "shortLine", widget: "text" }
+              - { label: "الموقع", name: "location", widget: "string" }
+              - { label: "الإيميل", name: "email", widget: "string" }
+              - { label: "رقم الهاتف", name: "phone", widget: "string" }
+              - { label: "رقم واتساب بدون +", name: "whatsapp", widget: "string" }
+              - { label: "رابط LinkedIn", name: "linkedin", widget: "string" }
+              - { label: "الصورة الشخصية", name: "photo", widget: "image" }
+              - { label: "ملف CV", name: "cvFile", widget: "file", required: false }
+              - { label: "عنوان قسم عني", name: "aboutTitle", widget: "string" }
+              - { label: "نبذة عني", name: "aboutText", widget: "text" }
+              - { label: "رسالة واتساب الجاهزة", name: "whatsappMessage", widget: "text" }
+
+          - label: "أرقام الواجهة"
+            name: "stats"
+            widget: "list"
+            summary: "{{fields.number}} - {{fields.label}}"
+            fields:
+              - { label: "الرقم / الكلمة", name: "number", widget: "string" }
+              - { label: "العنوان", name: "label", widget: "string" }
+              - { label: "ملاحظة", name: "note", widget: "string", required: false }
+
+          - label: "الخبرة العملية"
+            name: "experiences"
+            widget: "list"
+            summary: "{{fields.company}} - {{fields.role}}"
+            fields:
+              - { label: "الشركة", name: "company", widget: "string" }
+              - { label: "الوظيفة", name: "role", widget: "string" }
+              - { label: "الفترة", name: "period", widget: "string" }
+              - { label: "المكان", name: "location", widget: "string", required: false }
+              - { label: "التفاصيل", name: "details", widget: "text" }
+
+          - label: "المشروعات وشيتات Excel"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "اسم المشروع", name: "title", widget: "string" }
+              - { label: "التصنيف", name: "category", widget: "string" }
+              - { label: "الوصف", name: "summary", widget: "text" }
+              - { label: "صورة / أيقونة", name: "image", widget: "image" }
+              - { label: "ملف اختياري", name: "file", widget: "file", required: false }
+              - { label: "نص الزر", name: "buttonText", widget: "string", required: false }
+
+          - label: "المهارات"
+            name: "skills"
+            widget: "list"
+            summary: "{{fields.name}} - {{fields.level}}"
+            fields:
+              - { label: "اسم المهارة", name: "name", widget: "string" }
+              - { label: "المستوى", name: "level", widget: "string" }
+              - { label: "التفاصيل", name: "details", widget: "text" }
+              - { label: "أيقونة / صورة مصغرة", name: "icon", widget: "image" }
+
+          - label: "البرامج والأنظمة"
+            name: "programs"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "اسم البرنامج", name: "name", widget: "string" }
+              - { label: "الاستخدام", name: "usage", widget: "string" }
+              - { label: "التفاصيل", name: "details", widget: "text" }
+              - { label: "صورة البرنامج", name: "image", widget: "image" }
+
+          - label: "أنواع المستندات"
+            name: "documents"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "اسم المستند", name: "title", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "صورة مصغرة", name: "thumbnail", widget: "image" }
+              - { label: "ملف PDF", name: "pdf", widget: "file", required: false }
+
+          - label: "المعرض الشخصي والمهني"
+            name: "gallery"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "النوع", name: "type", widget: "string" }
+              - { label: "الصورة", name: "image", widget: "image" }
+              - { label: "الوصف", name: "description", widget: "text", required: false }
+
+          - label: "الشهادات"
+            name: "certificates"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "اسم الشهادة", name: "title", widget: "string" }
+              - { label: "الجهة", name: "issuer", widget: "string", required: false }
+              - { label: "التاريخ", name: "date", widget: "string", required: false }
+              - { label: "صورة الشهادة", name: "image", widget: "image" }
+              - { label: "ملف PDF اختياري", name: "file", widget: "file", required: false }
+
+          - label: "الكورسات"
+            name: "courses"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "اسم الكورس", name: "title", widget: "string" }
+              - { label: "الجهة", name: "provider", widget: "string", required: false }
+              - { label: "التفاصيل", name: "details", widget: "text", required: false }

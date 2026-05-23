@@ -1,0 +1,13 @@
+# بديل لو Git Gateway غير متاح عندك في Netlify.
+# غيّر owner/repo إلى اسم حساب GitHub واسم الريبو.
+# هذا الاختيار يحتاج GitHub OAuth Provider في Netlify.
+backend:
+  name: github
+  repo: owner/repo
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+locale: "ar"
+
+# انسخ باقي collections من config.yml الأساسي كما هي.
