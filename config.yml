@@ -1,0 +1,191 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "assets/uploads"
+
+locale: "ar"
+
+collections:
+  - name: "site"
+    label: "SnapFolio Content"
+    files:
+      - name: "data"
+        label: "بيانات الموقع بالكامل"
+        file: "content/data.json"
+        format: "json"
+        fields:
+          - label: "إعدادات الموقع"
+            name: "meta"
+            widget: "object"
+            collapsed: false
+            fields:
+              - {label: "اسم الموقع", name: "siteName", widget: "string"}
+              - {label: "الاسم الصغير تحت اللوجو", name: "brandSubtitle", widget: "string", required: false}
+              - {label: "لون الموقع الأساسي", name: "primaryColor", widget: "color", required: false}
+              - {label: "Password Hash - لا تعدل", name: "passwordHash", widget: "hidden", required: false}
+
+          - label: "البيانات الشخصية"
+            name: "profile"
+            widget: "object"
+            collapsed: false
+            fields:
+              - {label: "الاسم بالعربي", name: "nameAr", widget: "string"}
+              - {label: "الاسم بالإنجليزي", name: "nameEn", widget: "string"}
+              - {label: "المسمى الوظيفي", name: "role", widget: "string"}
+              - {label: "سطر تخصص فوق الاسم", name: "label", widget: "string", required: false}
+              - {label: "الجملة التعريفية", name: "tagline", widget: "text", required: false}
+              - {label: "المدينة / الدولة", name: "location", widget: "string", required: false}
+              - {label: "الإيميل", name: "email", widget: "string"}
+              - {label: "رقم الهاتف للعرض", name: "phoneDisplay", widget: "string", required: false}
+              - {label: "رقم واتساب بدون + أو مسافات", name: "phoneClean", widget: "string", required: false}
+              - {label: "رابط LinkedIn", name: "linkedin", widget: "string", required: false}
+              - {label: "رسالة واتساب الجاهزة", name: "whatsappMessage", widget: "text", required: false}
+              - {label: "الصورة الشخصية", name: "photo", widget: "image", required: false}
+              - {label: "صورة خلفية الهيرو", name: "heroPhoto", widget: "image", required: false}
+              - {label: "ملف CV", name: "cv", widget: "file", required: false}
+
+          - label: "نبذة عني"
+            name: "about"
+            widget: "object"
+            collapsed: false
+            fields:
+              - {label: "النص", name: "text", widget: "text"}
+              - label: "كلمات تعريفية"
+                name: "tags"
+                widget: "list"
+                required: false
+                field: {label: "Tag", name: "tag", widget: "string"}
+
+          - label: "شريط المعايير"
+            name: "standards"
+            widget: "list"
+            required: false
+            field: {label: "عنصر", name: "item", widget: "string"}
+
+          - label: "أرقام الواجهة"
+            name: "stats"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.value}} - {{fields.label}}"
+            fields:
+              - {label: "القيمة", name: "value", widget: "string"}
+              - {label: "العنوان", name: "label", widget: "string"}
+              - {label: "الوصف", name: "description", widget: "string", required: false}
+              - {label: "اسم الأيقونة", name: "icon", widget: "string", required: false}
+
+          - label: "الخبرة العملية"
+            name: "experience"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}} - {{fields.company}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "المسمى", name: "title", widget: "string"}
+              - {label: "الشركة", name: "company", widget: "string"}
+              - {label: "الفترة", name: "period", widget: "string", required: false}
+              - {label: "المكان", name: "place", widget: "string", required: false}
+              - {label: "الوصف", name: "description", widget: "text"}
+
+          - label: "الخدمات / المهام"
+            name: "services"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "العنوان", name: "title", widget: "string"}
+              - {label: "الوصف", name: "description", widget: "text"}
+              - {label: "اسم الأيقونة", name: "icon", widget: "string", required: false}
+
+          - label: "المهارات"
+            name: "skills"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.name}} - {{fields.level}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "اسم المهارة", name: "name", widget: "string"}
+              - {label: "المستوى", name: "level", widget: "string", required: false}
+              - {label: "التصنيف", name: "category", widget: "string", required: false}
+              - {label: "الوصف", name: "description", widget: "text", required: false}
+              - {label: "اسم أيقونة داخلية", name: "icon", widget: "string", required: false}
+              - {label: "صورة/أيقونة للمهارة", name: "iconImage", widget: "image", required: false}
+
+          - label: "أنواع المستندات"
+            name: "documents"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.name}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "اسم المستند", name: "name", widget: "string"}
+              - {label: "التصنيف", name: "category", widget: "string", required: false}
+              - {label: "الوصف", name: "description", widget: "text", required: false}
+              - {label: "صورة مصغرة", name: "image", widget: "image", required: false}
+              - {label: "ملف PDF", name: "file", widget: "file", required: false}
+              - {label: "اسم الملف عند التحميل", name: "fileName", widget: "string", required: false}
+
+          - label: "المشروعات وشيتات Excel"
+            name: "sheets"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "العنوان", name: "title", widget: "string"}
+              - {label: "التصنيف", name: "category", widget: "string", required: false}
+              - {label: "الوصف", name: "description", widget: "text", required: false}
+              - {label: "صورة", name: "image", widget: "image", required: false}
+              - {label: "ملف Excel/PDF", name: "file", widget: "file", required: false}
+              - {label: "اسم الملف عند التحميل", name: "fileName", widget: "string", required: false}
+
+          - label: "البرامج والأنظمة"
+            name: "programs"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "اسم البرنامج", name: "title", widget: "string"}
+              - {label: "المستوى", name: "level", widget: "string", required: false}
+              - {label: "صورة/أيقونة البرنامج", name: "image", widget: "image", required: false}
+              - {label: "الوصف", name: "description", widget: "text", required: false}
+
+          - label: "الشهادات والكورسات"
+            name: "certificates"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "اسم الشهادة", name: "title", widget: "string"}
+              - {label: "الجهة", name: "issuer", widget: "string", required: false}
+              - {label: "السنة", name: "year", widget: "string", required: false}
+              - {label: "صورة الشهادة", name: "image", widget: "image", required: false}
+              - {label: "ملف الشهادة", name: "file", widget: "file", required: false}
+              - {label: "اسم الملف عند التحميل", name: "fileName", widget: "string", required: false}
+
+          - label: "المعرض الشخصي والمهني"
+            name: "gallery"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "العنوان", name: "title", widget: "string"}
+              - {label: "الوصف", name: "description", widget: "text", required: false}
+              - {label: "الصورة", name: "image", widget: "image"}
+
+          - label: "ملفات التحميل"
+            name: "downloads"
+            widget: "list"
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "ID", name: "id", widget: "string", required: false}
+              - {label: "العنوان", name: "title", widget: "string"}
+              - {label: "النوع", name: "kind", widget: "string", required: false}
+              - {label: "الملف", name: "file", widget: "file"}
+              - {label: "اسم الملف عند التحميل", name: "fileName", widget: "string", required: false}

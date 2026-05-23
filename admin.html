@@ -1,19 +1,42 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=admin/">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SnapFolio Admin</title>
   <style>
-    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#080a12;color:#fff;font-family:Arial,Tahoma,sans-serif;text-align:center}
-    a{color:#ff365f}
+    body{margin:0;background:#080a12;color:#fff;font-family:Arial,Tahoma,sans-serif;min-height:100vh}
+    .boot{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:#080a12;z-index:1}
+    .boot-card{max-width:620px;border:1px solid rgba(225,29,63,.28);background:rgba(255,255,255,.045);border-radius:24px;padding:28px;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+    .boot h1{margin:0 0 8px;font-size:28px}.boot p{color:#aeb7c8;margin:0;line-height:1.9}.boot a{color:#ff365f;font-weight:900}
+    .boot small{display:block;color:#6f7a8d;margin-top:12px;line-height:1.7}.spin{width:38px;height:38px;border:3px solid rgba(255,255,255,.14);border-top-color:#ff365f;border-radius:50%;margin:0 auto 16px;animation:s 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
   </style>
 </head>
 <body>
-  <main>
-    <h1>جاري فتح لوحة الإدارة...</h1>
-    <p>لو لم يتم التحويل تلقائيًا، اضغط هنا: <a href="admin/">Admin</a></p>
-  </main>
+  <div class="boot" id="bootMsg">
+    <div class="boot-card">
+      <div class="spin"></div>
+      <h1>جاري تحميل لوحة الإدارة</h1>
+      <p>لو لم تظهر شاشة تسجيل الدخول، افتح الموقع من رابط Netlify وتأكد من تفعيل Identity + Git Gateway.</p>
+      <small>هذه صفحة admin.html المباشرة. لو لم تعمل، افتح <b>/admin/</b>.</small>
+      <p style="margin-top:14px"><a href="/admin/">فتح /admin/</a> &nbsp; | &nbsp; <a href="/admin.html">فتح admin.html</a></p>
+    </div>
+  </div>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script src="https://unpkg.com/decap-cms@3.8.3/dist/decap-cms.js"></script>
+  <script>
+    // Hide the loading cover after Decap has time to mount its UI.
+    setTimeout(function(){
+      var boot=document.getElementById('bootMsg');
+      if(boot) boot.style.display='none';
+    }, 4200);
+    window.addEventListener('error', function(e){
+      var boot=document.getElementById('bootMsg');
+      if(!boot) return;
+      boot.style.display='grid';
+      boot.querySelector('h1').textContent='لوحة الإدارة لم تفتح بالكامل';
+      boot.querySelector('p').innerHTML='غالبًا Identity أو Git Gateway غير متفعلين على Netlify، أو أنك فاتح الموقع من GitHub Pages بدل Netlify.';
+    });
+  </script>
 </body>
 </html>

@@ -28,7 +28,7 @@
       <a href="#programs">البرامج</a>
       <a href="#documents">المستندات</a>
       <a href="#contact">تواصل</a>
-      <a href="admin.html" class="admin-link">Admin</a>
+      <a href="admin/" class="admin-link">Admin</a>
     </nav>
   </header>
 
@@ -206,7 +206,7 @@
         }
       });
       window.netlifyIdentity.on('login', function() {
-        if (location.pathname !== '/admin/' && location.hash.includes('invite_token')) location.href = '/admin/';
+        if (!location.pathname.endsWith('/admin/') && location.hash.includes('invite_token')) location.href = new URL('admin/', location.origin).href;
       });
     }
   </script>

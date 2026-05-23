@@ -67,7 +67,7 @@
     $('#galleryGrid').innerHTML = d.gallery.map(x=>galleryCard(x)).join('');
     $('#downloadsList').innerHTML = d.downloads.map(x=>downloadItem(x)).join('');
     $('#contactCard').innerHTML = contactHtml(p);
-    $('#footerLinks').innerHTML = `<a href="admin.html">Admin</a><a href="${whatsapp(p)}" target="_blank" rel="noopener">WhatsApp</a><a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:${esc(p.email)}">Gmail</a>`;
+    $('#footerLinks').innerHTML = `<a href="admin/">Admin</a><a href="${whatsapp(p)}" target="_blank" rel="noopener">WhatsApp</a><a href="${esc(p.linkedin)}" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:${esc(p.email)}">Gmail</a>`;
     bindMedia(d);
     revealRefresh();
   }
